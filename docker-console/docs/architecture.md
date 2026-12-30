@@ -2,7 +2,7 @@
 
 Vetta 插件（id：`docker-console`）把本机的 Docker 做成一个工作台：实时看清容器、查出故障原因，并让 Agent 在用户设定的范围内操作 Docker。
 
-- 需要 Vetta Desktop 0.6.75 或更高（Plugin API `^2.23.0`）
+- 需要 Vetta Desktop 0.6.79 或更高（Plugin API `^2.23.0`）
 - 需要本机已安装并运行 Docker（Docker Desktop、OrbStack、Colima、Docker Engine 等），`docker` 命令在 PATH 中。插件不安装 Docker，也不改 PATH。
 - 插件用 `agent.command.run` / `agent.command.spawn` 执行 `docker`；Vetta 的插件设置里没允许时，页面会提示「Docker 访问已关闭」。
 
