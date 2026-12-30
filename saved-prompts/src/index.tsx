@@ -14,12 +14,15 @@ export default definePlugin({
 		ctx.ui.registerActivityTab({
 			id: "prompts",
 			label: "%plugin.name%",
+			icon: <span className="icon-[solar--bookmark-linear] size-4" />,
 			component: PromptPanel,
 			scope_use: ["conversation", "project"],
 		});
 		ctx.ui.registerWorkspaceView({
 			id: LIBRARY_VIEW_ID,
 			label: "%plugin.name%",
+			// The host draws images here in one color, which would fill in the star of the plugin's own icon.
+			icon: "icon-[solar--bookmark-linear]",
 			description: "%view.tagline%",
 			component: LibraryView,
 		});

@@ -1,7 +1,7 @@
 {
 	"id": "saved-prompts",
 	"name": "%plugin.name%",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"pluginApiVersion": "^2.23.0",
 	"entry": "dist/mf-manifest.json",
 	"moduleFederation": {
@@ -20,6 +20,6 @@
 	],
 	"description": "%plugin.description%",
 	"author": "Vetta",
-	"icon": "icon.svg",
+	"icon": "icon.png",
 	"defaultLocale": "en"
 }
